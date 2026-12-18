@@ -2,9 +2,9 @@
 
 Item-based collaborative filtering book recommender built on the Book-Crossing dataset, with a Streamlit app. Pick a book and get similar books.
 
-![App screenshot](screenshot.png)
 
-**Live demo:** add your Streamlit link here
+
+**Live demo:(https://book-recommendation-system-az9qzgrnba3anvpdu3a2rx.streamlit.app/)
 
 ## Features 🚀
 
