@@ -4,7 +4,7 @@ Item-based collaborative filtering book recommender built on the Book-Crossing d
 
 
 
-**Live demo:(https://book-recommendation-system-az9qzgrnba3anvpdu3a2rx.streamlit.app/)
+**Live demo:[** Open appp](https://book-recommendation-system-az9qzgrnba3anvpdu3a2rx.streamlit.app/)
 
 ## Features 🚀
 
